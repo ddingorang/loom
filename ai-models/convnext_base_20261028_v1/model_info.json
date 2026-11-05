@@ -1,0 +1,31 @@
+{
+  "model": "convnext_base.fb_in22k_ft_in1k",
+  "img_size": 224,
+  "classes": [
+    "primavera_bright",
+    "primavera_light",
+    "primavera_warm",
+    "estate_cool",
+    "estate_light",
+    "estate_soft",
+    "autunno_deep",
+    "autunno_soft",
+    "autunno_warm",
+    "inverno_bright",
+    "inverno_cool",
+    "inverno_deep"
+  ],
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "data_variant": "RGB-M",
+  "task": "subtypes",
+  "color_jitter": false
+}
